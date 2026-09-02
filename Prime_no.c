@@ -28,5 +28,5 @@ int main(){
         printf("the no is prime\n");
     }
     
-    printf("\nThe END.");
+    printf("The END.");
 }
